@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0b0c0e;
+  color: #f3eee6;
+  font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+::selection {
+  background: #c9a227;
+  color: #0b0c0e;
+}
+
+:focus-visible {
+  outline: 2px solid #e0c36a;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  main {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+}
+
+@layer components {
+  .page-wrap {
+    @apply mx-auto w-full max-w-page px-5;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-amber;
+  }
+
+  .card {
+    @apply border border-line bg-surface;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold uppercase tracking-[0.14em];
+  }
+
+  .btn-primary {
+    @apply btn bg-paper text-ink hover:bg-white;
+  }
+
+  .btn-ghost {
+    @apply btn border border-line text-paper hover:border-amber;
+  }
+
+  .text-link {
+    @apply text-amber underline decoration-amber/40 underline-offset-4 hover:decoration-amber;
+  }
+}

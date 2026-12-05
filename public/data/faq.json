@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Is this an official Tata Motors website?",
+    "answer": "No. Jabalpur Car Files is an independent customer documentation project and is not affiliated with, endorsed by, or operated by Tata Motors, any Tata group company, dealership, or service centre."
+  },
+  {
+    "question": "What is this website documenting?",
+    "answer": "It documents one owner's reported experience with a Tata Altroz CNG AMT, including the purchase, reported AMT fault recurrences, service interactions, evidence and the owner's replacement request."
+  },
+  {
+    "question": "Are all claims independently verified?",
+    "answer": "No. Each entry should identify whether it is the owner's account, supported by a document/video, or confirmed by an official written record. Supporting files will be linked where available."
+  },
+  {
+    "question": "Has the vehicle been replaced?",
+    "answer": "The latest status in this dataset is that the owner continues to seek replacement. Update this answer only when a confirmed outcome is documented."
+  },
+  {
+    "question": "Can the company add its response?",
+    "answer": "The site can publish a relevant official response with its date and source, presented in context and without editing its meaning."
+  }
+]

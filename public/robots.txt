@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with an absolute sitemap URL after VITE_SITE_ORIGIN is set.
+Sitemap: /sitemap.xml

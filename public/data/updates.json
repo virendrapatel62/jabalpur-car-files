@@ -1,0 +1,17 @@
+[
+  {
+    "id": "UPD-001",
+    "date": "2026-12-05",
+    "title": "Public case file structure created",
+    "body": "This project is being organised as a date-wise public record. The timeline is based on the owner's currently available account; supporting documents, videos and exact service records will be added as they are prepared for publication.",
+    "type": "site_update",
+    "relatedEventIds": [
+      "EVT-001",
+      "EVT-002",
+      "EVT-004",
+      "EVT-005",
+      "EVT-006",
+      "EVT-007"
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "REEL-001",
+    "title": "The beginning — new car and first issue",
+    "part": 1,
+    "publishDate": "",
+    "relatedEventIds": [
+      "EVT-001",
+      "EVT-002"
+    ],
+    "instagramUrl": "",
+    "embedUrl": "",
+    "thumbnailUrl": "",
+    "caption": "Add the original Instagram caption here.",
+    "status": "link_needed"
+  },
+  {
+    "id": "REEL-002",
+    "title": "The AMT fault returns in Bengaluru",
+    "part": 2,
+    "publishDate": "",
+    "relatedEventIds": [
+      "EVT-004"
+    ],
+    "instagramUrl": "",
+    "embedUrl": "",
+    "thumbnailUrl": "",
+    "caption": "Add the original Instagram caption here.",
+    "status": "link_needed"
+  },
+  {
+    "id": "REEL-003",
+    "title": "The Pondicherry recurrence",
+    "part": 3,
+    "publishDate": "",
+    "relatedEventIds": [
+      "EVT-005"
+    ],
+    "instagramUrl": "",
+    "embedUrl": "",
+    "thumbnailUrl": "",
+    "caption": "Add the original Instagram caption here.",
+    "status": "link_needed"
+  },
+  {
+    "id": "REEL-004",
+    "title": "The replacement request and service dispute",
+    "part": 4,
+    "publishDate": "",
+    "relatedEventIds": [
+      "EVT-006",
+      "EVT-007"
+    ],
+    "instagramUrl": "",
+    "embedUrl": "",
+    "thumbnailUrl": "",
+    "caption": "Add the original Instagram caption here.",
+    "status": "link_needed"
+  }
+]

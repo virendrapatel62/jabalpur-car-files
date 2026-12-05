@@ -1,0 +1,173 @@
+[
+  {
+    "id": "EVT-001",
+    "date": "2026-11-06",
+    "time": null,
+    "dateLabel": "6 November 2026",
+    "title": "Vehicle delivered",
+    "category": "purchase",
+    "severity": "info",
+    "location": "Jabalpur, Madhya Pradesh, India",
+    "summary": "The owner took delivery of a Tata Altroz CNG AMT from the Jabalpur dealership.",
+    "details": [
+      "The owner records the delivery date as 6 November 2026.",
+      "The odometer was approximately 390 km at delivery. The owner says this represented pre-delivery/stockyard-to-showroom running.",
+      "The owner estimates that the first AMT fault occurred after approximately 50 km of personal driving."
+    ],
+    "status": "recorded",
+    "statusLabel": "Purchase recorded",
+    "evidenceIds": [
+      "DOC-INVOICE-001"
+    ],
+    "relatedReelIds": [],
+    "verification": "Owner-provided account; confirm delivery and odometer details against invoice and delivery photographs."
+  },
+  {
+    "id": "EVT-002",
+    "date": "2026-11-07",
+    "time": "13:47",
+    "dateLabel": "7 November 2026 · approximately 1:47 PM",
+    "title": "First reported AMT FAULT — vehicle remained in Neutral",
+    "category": "amt_fault",
+    "severity": "critical",
+    "location": "Ahinsa Chowk, Jabalpur, Madhya Pradesh, India",
+    "summary": "The owner reports that the vehicle started but remained in Neutral, with no gear shift in Automatic or Manual mode, accompanied by a beep and an “AMT FAULT” warning.",
+    "details": [
+      "The vehicle reportedly would not shift out of Neutral in either Automatic or Manual mode.",
+      "A beeping sound and an “AMT FAULT” warning were displayed.",
+      "The owner contacted the dealership/purchase-delivery contact for assistance.",
+      "According to the owner, Akash Shrivastava arranged quick assistance from Piyush Chaturvedi and a mechanic whose name is not currently recorded.",
+      "The team carried out checks/adjustments around the vehicle's electronics, after which the vehicle started working again.",
+      "The owner was advised to bring the vehicle to the service centre for a laptop scan/diagnosis.",
+      "A later explanation relayed to the owner was that some connections were loose and a sensor therefore did not work. The precise root cause and supporting diagnostic report were not explained to the owner's satisfaction."
+    ],
+    "status": "recurrence_reported",
+    "statusLabel": "Temporarily operational; same fault later reported again",
+    "evidenceIds": [
+      "DOC-AMT-VIDEO-001",
+      "DOC-COMMS-001"
+    ],
+    "relatedReelIds": [],
+    "verification": "Owner-provided account. Attach original dashboard video, call/WhatsApp records and job card if available."
+  },
+  {
+    "id": "EVT-003",
+    "date": "2026-11-07",
+    "time": null,
+    "dateLabel": "7 November 2026",
+    "title": "Rear-right rattling complaint",
+    "category": "noise_complaint",
+    "severity": "medium",
+    "location": "Jabalpur, Madhya Pradesh, India",
+    "summary": "The owner also reported a “khatt-khatt” / rattling noise from the rear-right area over small potholes and speed breakers.",
+    "details": [
+      "The noise was described as coming from the rear-right side while going over small potholes or speed breakers.",
+      "The owner later understood this complaint to have been marked/addressed as resolved for the time being."
+    ],
+    "status": "reported_resolved",
+    "statusLabel": "Reported as resolved for the time being",
+    "evidenceIds": [],
+    "relatedReelIds": [],
+    "verification": "Confirm the exact service date and job-card wording before describing it as formally closed."
+  },
+  {
+    "id": "EVT-004",
+    "date": "2026-11-16",
+    "time": null,
+    "dateLabel": "16 November 2026",
+    "title": "AMT FAULT recurred twice in Bengaluru traffic",
+    "category": "amt_fault",
+    "severity": "critical",
+    "location": "Bengaluru, Karnataka, India",
+    "summary": "The owner reports two recurrences of the same AMT fault within approximately 30 minutes in heavy Bengaluru traffic.",
+    "details": [
+      "The same AMT FAULT condition reportedly occurred twice within approximately 30 minutes.",
+      "The owner describes feeling panicked and losing confidence in the vehicle.",
+      "The owner contacted Roadside Assistance (RSA) and expected the vehicle to be taken to a Bengaluru service centre.",
+      "The owner wanted the earlier Jabalpur complaint and diagnosis/resolution history shared with the Bengaluru service centre.",
+      "The owner also asked about an AMT fuse; the exact action that temporarily restored operation is not confirmed in the current record."
+    ],
+    "occurrenceCount": 2,
+    "status": "recurrence_reported",
+    "statusLabel": "Same fault reported twice",
+    "evidenceIds": [
+      "DOC-AMT-VIDEO-002",
+      "DOC-COMMS-002"
+    ],
+    "relatedReelIds": [],
+    "verification": "Owner-provided account. Add RSA case number, Bengaluru job card and original videos when available."
+  },
+  {
+    "id": "EVT-005",
+    "date": "2026-11-21",
+    "time": null,
+    "dateLabel": "21 November 2026",
+    "title": "Same AMT FAULT reported during Pondicherry trip",
+    "category": "amt_fault",
+    "severity": "critical",
+    "location": "Pondicherry (Puducherry), India",
+    "summary": "The owner reports that the same AMT FAULT returned during traffic on a trip to Pondicherry and the vehicle stopped again.",
+    "details": [
+      "The owner says the issue occurred in traffic and that the vehicle stopped with the same fault.",
+      "The owner notes that the issue had not occurred on the highway during that trip, but repeated stoppages in traffic remained a serious concern.",
+      "The owner asked that this be treated as another recurrence of the same unresolved issue, not as an unrelated new complaint."
+    ],
+    "status": "recurrence_reported",
+    "statusLabel": "Same fault reported again",
+    "evidenceIds": [
+      "DOC-AMT-VIDEO-003"
+    ],
+    "relatedReelIds": [],
+    "verification": "Owner-provided account. Confirm exact location, time and any RSA/service record before adding them."
+  },
+  {
+    "id": "EVT-006",
+    "date": "2026-12-01",
+    "time": null,
+    "dateLabel": "1–2 December 2026",
+    "title": "Clutch plate cost-sharing request disputed",
+    "category": "warranty_dispute",
+    "severity": "high",
+    "location": "Service centre interaction; exact location to confirm",
+    "summary": "The owner reports being asked to pay 50% of the clutch plate replacement cost, with the issue described as wear and tear.",
+    "details": [
+      "The owner disputes the wear-and-tear classification because the AMT fault was first reported the day after delivery, at very low personal-use distance.",
+      "The owner questions whether replacing only the clutch plate addresses the underlying cause, given that the exact root cause of the recurring AMT fault has not been clearly established to the owner's satisfaction.",
+      "The owner refers to the vehicle owner's manual warranty wording concerning defects in material and workmanship and the stated warranty period of 3 years or 1,00,000 km. The exact applicable terms and exclusions should be checked against the supplied manual and warranty booklet.",
+      "The owner wants the dispute and any payment, if made, documented as a warranty claim dispute / paid under protest where applicable."
+    ],
+    "status": "disputed",
+    "statusLabel": "Owner disputes wear-and-tear classification",
+    "evidenceIds": [
+      "DOC-WARRANTY-001",
+      "DOC-SERVICE-001",
+      "DOC-COMMS-003"
+    ],
+    "relatedReelIds": [],
+    "verification": "The exact date, amount, estimate, job-card wording and whether any payment was actually made are not confirmed in this dataset."
+  },
+  {
+    "id": "EVT-007",
+    "date": "2026-12-03",
+    "time": null,
+    "dateLabel": "3 December 2026",
+    "title": "Another AMT fault reported during the home-to-office commute",
+    "category": "amt_fault",
+    "severity": "critical",
+    "location": "Commute between home and office; exact location not published",
+    "summary": "The owner reports another recurrence during a short commute of approximately 7–8 km, with the issue occurring after roughly 4 km.",
+    "details": [
+      "The owner says the vehicle developed the same issue while travelling from home to the office.",
+      "The total commute was approximately 7–8 km; the issue reportedly appeared after around 4 km.",
+      "The incident disrupted the owner's workday and routine.",
+      "The owner said a video would be shared as evidence."
+    ],
+    "status": "recurrence_reported",
+    "statusLabel": "Latest reported recurrence in this record",
+    "evidenceIds": [
+      "DOC-AMT-VIDEO-004"
+    ],
+    "relatedReelIds": [],
+    "verification": "Owner-provided account. Attach the promised video and any related service/RSA record when available."
+  }
+]

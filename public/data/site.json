@@ -1,0 +1,55 @@
+{
+  "site": {
+    "name": "Jabalpur Car Files",
+    "shortName": "JCF",
+    "domainCandidate": "JabalpurCarFiles.in",
+    "tagline": "A Customer's Story. Every Incident. Every Update.",
+    "description": "An independent, evidence-led record of one customer's Tata Altroz CNG AMT ownership experience, documented from Jabalpur, Madhya Pradesh.",
+    "location": "Jabalpur, Madhya Pradesh, India",
+    "founded": "2026-12-05",
+    "language": [
+      "en",
+      "hi"
+    ],
+    "disclaimer": "Jabalpur Car Files is an independent customer documentation project. It is not an official Tata Motors, Tata, dealership, or service-centre website and is not affiliated with or endorsed by those entities. References to brands and products are for factual identification and commentary."
+  },
+  "case": {
+    "id": "JCF-001",
+    "title": "Tata Altroz CNG AMT — Customer Experience Record",
+    "subtitle": "A new-car purchase, recurring AMT fault reports, service interactions and an ongoing replacement request.",
+    "status": "ongoing",
+    "statusLabel": "Ongoing — replacement request not confirmed as resolved",
+    "vehicle": {
+      "make": "Tata",
+      "model": "Altroz",
+      "variant": "CNG AMT",
+      "deliveryDate": "2026-11-06",
+      "deliveryOdometerKm": 390,
+      "deliveryOdometerNote": "Approximately 390 km was displayed/reported at delivery. The owner says this was stockyard-to-showroom or pre-delivery running, not distance personally driven after handover.",
+      "ownerDrivenBeforeFirstFaultKm": 50,
+      "ownerDrivenBeforeFirstFaultNote": "The owner estimates approximately 50 km of personal driving before the first reported AMT fault.",
+      "chassisNumber": "",
+      "registrationNumber": ""
+    },
+    "seller": {
+      "name": "Commercial Automobiles Car (P) Ltd.",
+      "city": "Jabalpur",
+      "country": "India",
+      "note": "Use the exact legal dealership name shown on the purchase invoice before publishing. This record reflects the owner's account."
+    },
+    "ownerPosition": "The owner is seeking vehicle replacement and a written response, and does not consider repeated temporary repairs or an unverified diagnosis sufficient to restore confidence.",
+    "summary": {
+      "reportedAmtFaultOccurrences": 5,
+      "distinctAmtFaultDates": 4,
+      "citiesMentioned": [
+        "Jabalpur",
+        "Bengaluru",
+        "Pondicherry"
+      ],
+      "firstReportedFaultDate": "2026-11-07",
+      "latestReportedFaultDate": "2026-12-03",
+      "countNote": "Count is based on the owner's currently documented account: one occurrence on 7 Nov, two on 16 Nov, one on 21 Nov and one on 3 Dec 2026. Update this count if records establish a different total."
+    },
+    "lastReviewed": "2026-12-05"
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "DOC-INVOICE-001",
+    "title": "Vehicle purchase invoice / payment receipt",
+    "type": "purchase_document",
+    "date": null,
+    "description": "Purchase/payment receipt referenced by the owner. Upload a redacted public copy if desired.",
+    "url": "",
+    "visibility": "private_until_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-AMT-VIDEO-001",
+    "title": "7 November AMT FAULT video",
+    "type": "video",
+    "date": "2026-11-07",
+    "description": "Original video showing the dashboard warning/vehicle condition, if available.",
+    "url": "",
+    "visibility": "public_when_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-COMMS-001",
+    "title": "7 November assistance communications",
+    "type": "communication",
+    "date": "2026-11-07",
+    "description": "Relevant redacted messages/call records about the roadside assistance arranged after the first fault.",
+    "url": "",
+    "visibility": "private_until_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-AMT-VIDEO-002",
+    "title": "16 November Bengaluru recurrence videos",
+    "type": "video",
+    "date": "2026-11-16",
+    "description": "Videos for the two reported AMT fault recurrences in Bengaluru, if available.",
+    "url": "",
+    "visibility": "public_when_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-COMMS-002",
+    "title": "Bengaluru RSA / service communications",
+    "type": "communication",
+    "date": "2026-11-16",
+    "description": "Redacted RSA case details and service-centre communications, if available.",
+    "url": "",
+    "visibility": "private_until_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-AMT-VIDEO-003",
+    "title": "21 November Pondicherry recurrence video",
+    "type": "video",
+    "date": "2026-11-21",
+    "description": "Original evidence of the same AMT fault during the Pondicherry trip, if available.",
+    "url": "",
+    "visibility": "public_when_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-WARRANTY-001",
+    "title": "Owner's manual warranty pages",
+    "type": "warranty_document",
+    "date": null,
+    "description": "Relevant warranty pages cited by the owner. Verify exact wording, page numbers and exclusions against the actual manual before publishing.",
+    "url": "",
+    "visibility": "redacted_copy_required",
+    "verified": false
+  },
+  {
+    "id": "DOC-SERVICE-001",
+    "title": "Clutch plate estimate / job card",
+    "type": "service_document",
+    "date": null,
+    "description": "Service estimate or job card showing the proposed clutch plate work and cost-sharing request, if available.",
+    "url": "",
+    "visibility": "redacted_copy_required",
+    "verified": false
+  },
+  {
+    "id": "DOC-COMMS-003",
+    "title": "Warranty / clutch plate dispute communications",
+    "type": "communication",
+    "date": "2026-12-01",
+    "description": "Redacted communications regarding the wear-and-tear classification and 50% payment request.",
+    "url": "",
+    "visibility": "private_until_uploaded",
+    "verified": false
+  },
+  {
+    "id": "DOC-AMT-VIDEO-004",
+    "title": "3 December commute recurrence video",
+    "type": "video",
+    "date": "2026-12-03",
+    "description": "Video the owner said would be shared after the latest reported recurrence.",
+    "url": "",
+    "visibility": "public_when_uploaded",
+    "verified": false
+  }
+]

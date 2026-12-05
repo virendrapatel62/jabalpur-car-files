@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Domain registration is not confirmed.
+  Before publishing, replace {{ORIGIN}} with VITE_SITE_ORIGIN and drop the trailing slash.
+  Event URLs use stable IDs from public/data/timeline.json. Update this file when events are added.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ORIGIN}}/</loc></url>
+  <url><loc>{{ORIGIN}}/timeline</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-001</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-002</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-003</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-004</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-005</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-006</loc></url>
+  <url><loc>{{ORIGIN}}/timeline/EVT-007</loc></url>
+  <url><loc>{{ORIGIN}}/evidence</loc></url>
+  <url><loc>{{ORIGIN}}/communications</loc></url>
+  <url><loc>{{ORIGIN}}/updates</loc></url>
+  <url><loc>{{ORIGIN}}/reels</loc></url>
+  <url><loc>{{ORIGIN}}/about</loc></url>
+  <url><loc>{{ORIGIN}}/faq</loc></url>
+</urlset>

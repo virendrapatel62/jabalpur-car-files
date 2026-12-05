@@ -1,0 +1,57 @@
+[
+  {
+    "id": "COM-001",
+    "date": "2026-11-07",
+    "channel": "in_person_or_phone",
+    "party": "Akash Shrivastava / assistance arranged through dealership contact",
+    "subject": "Immediate help after first AMT fault",
+    "summary": "The owner says Akash Shrivastava arranged Piyush Chaturvedi and a mechanic to assist. The vehicle became operational after checks/adjustments, and the owner was advised to visit the service centre for a laptop scan.",
+    "sourceDocumentIds": [
+      "DOC-COMMS-001"
+    ],
+    "responseType": "assistance_reported",
+    "exactQuote": "",
+    "verification": "Owner's recollection; do not present paraphrase as a verbatim company statement."
+  },
+  {
+    "id": "COM-002",
+    "date": "2026-11-07",
+    "channel": "verbal",
+    "party": "Service personnel (individual not confirmed)",
+    "subject": "Explanation relayed after initial fault",
+    "summary": "The owner recalls being told that some connections were loose and a sensor did not work. The owner says the exact root cause was not explained.",
+    "sourceDocumentIds": [],
+    "responseType": "verbal_explanation_reported",
+    "exactQuote": "",
+    "verification": "Verbal explanation as recalled by owner; not an independently verified diagnostic finding."
+  },
+  {
+    "id": "COM-003",
+    "date": "2026-11-16",
+    "channel": "phone_or_rsa",
+    "party": "Roadside Assistance / Bengaluru service centre",
+    "subject": "Assistance after recurring AMT fault",
+    "summary": "The owner reports contacting RSA and expecting the vehicle to be taken to a Bengaluru service centre. Exact case number and written response are not yet added.",
+    "sourceDocumentIds": [
+      "DOC-COMMS-002"
+    ],
+    "responseType": "assistance_requested",
+    "exactQuote": "",
+    "verification": "Add RSA ticket number and actual service-centre record."
+  },
+  {
+    "id": "COM-004",
+    "date": "2026-12-01",
+    "channel": "service_interaction",
+    "party": "Service centre (name to confirm)",
+    "subject": "50% clutch plate replacement cost request",
+    "summary": "The owner reports being asked to bear 50% of the clutch plate replacement cost, with the issue described as wear and tear. The owner disputes this classification.",
+    "sourceDocumentIds": [
+      "DOC-SERVICE-001",
+      "DOC-COMMS-003"
+    ],
+    "responseType": "cost_request_disputed",
+    "exactQuote": "",
+    "verification": "Exact estimate, date, service-centre identity and wording to be confirmed from documents."
+  }
+]
